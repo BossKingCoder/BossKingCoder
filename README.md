@@ -3,7 +3,7 @@
 <td>
 
 <p align="center">
-  <img src="terminal-header.svg" alt="Hi there, I'm Shaurya 👋" width="100%" />
+  <img src="terminal-header.svg" alt="Hi there, I'm Shaurya 👋" width="560" />
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@ I'm a Year 8 student at Wallington County Grammar School 🏫 with a growing int
 </p>
 
 <p align="center">
-  <img src="terminal-footer.svg" alt="Thanks for visiting!" width="100%" />
+  <img src="terminal-footer.svg" alt="Thanks for visiting!" width="560" />
 </p>
 
 </td>
