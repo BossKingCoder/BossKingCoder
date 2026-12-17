@@ -32,7 +32,7 @@ I'm a Year 8 student at Wallington County Grammar School 🏫 with a growing int
 - [**Shaurya's Hub**](https://shauryashub.dev/visit?ref=github): my own web hub, a project I built and run myself
 
 ## 📫 How to Reach Me
-- 📧 Email: 25skshi@wcgschool.co.uk
+- 📧 Email: shaurya@shauryakshitij.com
 - 💬 Or open an issue on one of my repos here on GitHub
 
 <p align="center"><i>Feel free to check back — this profile will grow as I do. 🌱</i></p>
